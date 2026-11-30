@@ -1,29 +1,84 @@
-# AURELIA
+# AURELIA – Luxury Watch Website
 
-AURELIA is a modern and responsive frontend website designed with a clean, elegant, and user-friendly interface. The project focuses on creating a visually appealing web experience with smooth layouts, interactive elements, and responsive design across different screen sizes.
+AURELIA is a modern and elegant luxury watch brand website designed to showcase premium timepieces through a sophisticated user interface. The website focuses on luxury branding, elegant layouts, interactive elements, and a responsive browsing experience.
 
-## 🚀 Features
+## 🌐 Live Demo
 
-* Modern and clean UI design
-* Fully responsive layout
-* Interactive navigation
-* Smooth animations and transitions
-* Responsive sections and components
-* User-friendly interface
-* Optimized layout for desktop, tablet, and mobile devices
+[Visit AURELIA Website](https://aurelia-phi-sand.vercel.app/)
 
-## 🛠️ Technologies Used
+## ✨ Features
 
-* HTML5
-* CSS3
-* JavaScript
-* Tailwind Css
+- **Luxury Homepage:** Premium hero section with elegant typography and visuals.
+- **Heritage Section:** Showcases the brand's history and identity.
+- **Watch Collection:** Displays premium watch collections with product details.
+- **Product Specifications:** View detailed information about individual timepieces.
+- **Craftsmanship Section:** Highlights watchmaking quality and materials.
+- **Ownership Plans:** Displays different watch ownership tiers.
+- **Interactive Reservation Form:** Allows visitors to submit watch reservation enquiries.
+- **Dark/Light Theme:** Interactive theme toggle.
+- **FAQ Section:** Provides information about ownership and certifications.
+- **Newsletter Subscription:** Email subscription interface.
+- **Responsive Design:** Optimized for desktop, tablet, and mobile screens.
+- **Smooth Interactions:** Interactive navigation, buttons, and visual effects.
 
-## 📌 Project Purpose
+## 🛠️ Tech Stack
 
-The main purpose of AURELIA is to practice and demonstrate frontend web development skills by creating a modern, responsive, and interactive website using core web technologies.
+- HTML5 – Website structure
+- CSS3 – Styling, layouts, animations, and responsive design
+- JavaScript – Interactive functionality and dynamic behaviour
+- Bootstrap 5 – Responsive grid and layout components
+- Git & GitHub – Version control
+- Vercel – Deployment
 
 ## 📂 Project Structure
 
-The project contains structured HTML pages, CSS styling, JavaScript functionality, and required assets such as images, icons, and other design resources.
+```text
+AURELIA/
+│
+├── index.html
+│
+├── assets/
+│   ├── images/
+│   └── icons/
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── README.md
+```
 
+*Folder structure ko apne actual project files ke according update karna.*
+
+## 🚀 Run Locally
+
+1. Clone the repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+2. Open the project folder:
+
+```bash
+cd AURELIA
+```
+
+3. Open `index.html` in your browser, or use the VS Code Live Server extension.
+
+## 🎯 Project Purpose
+
+This project was developed to practice frontend web development, responsive layouts, modern UI design, JavaScript interactions, and creating a premium brand experience.
+
+## 👨‍💻 Author
+
+**Harsh Vaghasiya**
+
+- GitHub: https://github.com/vaghasiya-harsh
+- LinkedIn: https://linkedin.com/in/harsh-vaghasiya-0ba663360/
+
+## 🔗 Live Website
+
+https://aurelia-phi-sand.vercel.app/
